@@ -42,8 +42,11 @@
 ### 📊 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=matheushodecker&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheushodecker&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=matheushodecker&theme=tokyonight" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=matheushodecker&theme=tokyonight" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=matheushodecker&theme=tokyonight&hide_border=true&locale=pt_BR" />
 </p>
 
 ### 📫 Contato
